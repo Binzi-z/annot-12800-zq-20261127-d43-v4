@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "events": [
+    {
+      "id": "S01",
+      "organization": "training",
+      "kind": "compound_interface"
+    },
+    {
+      "id": "S02",
+      "organization": "training",
+      "kind": "isolation_unit"
+    },
+    {
+      "id": "S03",
+      "organization": "training",
+      "kind": "descriptor_identity"
+    }
+  ]
+}
