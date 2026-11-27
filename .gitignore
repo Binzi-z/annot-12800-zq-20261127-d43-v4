@@ -11,3 +11,7 @@ __pycache__/
 artifacts/
 recordings/
 *.mp4
+bin/
+*.exe
+*.test
+*.out
